@@ -64,3 +64,6 @@ Run employees.mongodb.js in mongosh or MongoDB Compass.
 
 Full Stack Development Lab
 MT2 Lab Examination - Set F
+
+**NAME** PRIYANSHU SHARMA
+
